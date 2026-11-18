@@ -499,6 +499,54 @@
       "cta_k": "In Development",
       "cta_title": "Odds, <span class='g'>checked</span>.",
       "cta_lede": "Predictor is in active development. Reach out if you want to follow the build."
+    },
+    {
+      "slug": "binrunner",
+      "name": "Binrunner",
+      "status": "In Development",
+      "status_class": "",
+      "has_detail": true,
+      "external": false,
+      "thumb": "products/binrunner.svg",
+      "thumb_kind": "tile",
+      "cta_card": "View project",
+      "card_tagline": "An assistant editor that never sleeps.",
+      "card_desc": "An assistant editor agent and a full Avid Media Composer MCP, so an AI can work your bins, media and turnovers. Other platforms coming soon.",
+      "shot": "products/binrunner.svg",
+      "shot_kind": "tile",
+      "meta_desc": "Binrunner is an assistant editor agent and a full Avid Media Composer MCP. In development at LionRose, with other platforms coming soon.",
+      "og_image": "products/og-binrunner.png",
+      "tagline": "An assistant editor that never sleeps.",
+      "sub": "An assistant editor agent and a full Avid MCP, built for the edit bay.",
+      "h2": "Your assistant editor, <span class='g'>on call</span>.",
+      "paras": [
+        "Binrunner is an assistant editor agent. It checks bins, preps media and builds turnover packages, so editors spend their time on the story.",
+        "Under the agent sits a full Avid Media Composer MCP, so any AI tool can work with your projects through one safe door. Other editing platforms are coming soon."
+      ],
+      "feats": [
+        [
+          "Assistant editor agent",
+          "Bin checks, media prep and turnover packages."
+        ],
+        [
+          "Full Avid MCP",
+          "Every Media Composer tool available to your AI."
+        ],
+        [
+          "Safe by design",
+          "Guards run before anything is written to a bin."
+        ],
+        [
+          "More platforms soon",
+          "Other editing systems are on the way."
+        ]
+      ],
+      "words": "BINRUNNER,AVID,BINS,TURNOVER,MCP",
+      "cta_href": "mailto:info@lionrose.ai?subject=Binrunner",
+      "cta_label": "Start a Conversation",
+      "cta_k": "In Development",
+      "cta_title": "An assistant editor, <span class='g'>always ready</span>.",
+      "cta_lede": "Binrunner is in active development. Reach out if you want to follow the build."
     }
   ]
 }
