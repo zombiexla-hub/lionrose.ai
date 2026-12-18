@@ -158,12 +158,12 @@
         ]
       ],
       "words": "ADVISOR,ANALYZER,SIGNAL,NOISE,TRACK RECORD",
-      "cta_href": "https://advisor-analyzer.netlify.app",
+      "cta_href": "https://advisoranalyzer.net",
       "cta_label": "Open the Live Board",
       "cta_k": "Live",
       "cta_title": "Advisor Analyzer is <span class='g'>live</span>.",
       "cta_lede": "The board is public and free to read. New calls are graded and added every day.",
-      "href": "https://advisor-analyzer.netlify.app"
+      "href": "https://advisoranalyzer.net"
     },
     {
       "slug": "book-keepr",
