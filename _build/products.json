@@ -464,22 +464,22 @@
       "thumb_kind": "tile",
       "cta_card": "View project",
       "card_tagline": "An assistant editor that never sleeps.",
-      "card_desc": "An assistant editor agent and a full Avid Media Composer MCP, so an AI can work your bins, media and turnovers, and find a shot or a line by description. Other platforms coming soon.",
+      "card_desc": "An assistant / junior editor agent and a full Avid Media Composer MCP. It builds bins and sequences, groups clips, pulls selects, preps media, checks sequences, makes outputs, and finds any shot or line by description. Other platforms coming soon!",
       "shot": "products/binrunner.svg",
       "shot_kind": "tile",
-      "meta_desc": "Binrunner is an assistant editor agent and a full Avid Media Composer MCP, with search by picture and by speech. In testing at LionRose, with other platforms coming soon.",
+      "meta_desc": "Binrunner is an assistant / junior editor agent and a full Avid Media Composer MCP: bins, sequences, groups, selects, outputs, and search by picture and speech. In testing at LionRose. Other platforms coming soon!",
       "og_image": "products/og-binrunner.png",
       "tagline": "An assistant editor that never sleeps.",
-      "sub": "An assistant editor agent and a full Avid MCP, built for the edit bay.",
+      "sub": "An assistant / junior editor agent and a full Avid MCP, built for the edit bay.",
       "h2": "Your assistant editor, <span class='g'>on call</span>.",
       "paras": [
-        "Binrunner is an assistant editor agent. It checks bins, preps media and builds turnover packages, so editors spend their time on the story. Describe a shot or a line, and it finds the footage.",
-        "Under the agent sits a full Avid Media Composer MCP, so any AI tool can work with your projects through one safe door. Other editing platforms are coming soon."
+        "Binrunner is an assistant / junior editor agent. It builds bins and sequences, groups clips, pulls selects, preps media, takes in notes, versions the cut and makes outputs, so editors spend their time on the story. Describe a shot or a line, and it finds the footage.",
+        "Under the agent sits a full Avid Media Composer MCP, so any AI tool can work with your projects. Other platforms coming soon! Not affiliated with or endorsed by Avid Technology, Inc."
       ],
       "feats": [
         [
-          "Assistant editor agent",
-          "Bin checks, media prep and turnover packages."
+          "Assistant / junior editor agent",
+          "Builds bins and sequences, groups clips, pulls selects and makes outputs."
         ],
         [
           "Full Avid MCP",
@@ -490,8 +490,8 @@
           "Describe a shot or a line and it finds the footage."
         ],
         [
-          "Safe by design",
-          "Guards run before anything is written to a bin."
+          "Overnight checks",
+          "Checks the project while you sleep. The problem list is ready by morning."
         ]
       ],
       "words": "BINRUNNER,AVID,BINS,TURNOVER,MCP",
