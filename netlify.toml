@@ -2,6 +2,30 @@
   publish = "."
 
 [[redirects]]
+  from = "/p-signal-noise"
+  to = "/p-advisor-analyzer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-signal-noise.html"
+  to = "/p-advisor-analyzer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-un-chipped"
+  to = "/#building"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-un-chipped.html"
+  to = "/#building"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

@@ -117,26 +117,26 @@
       "cta_lede": "Verity runs every day inside LionRose while we keep testing and refining it. It is not available outside the studio yet."
     },
     {
-      "slug": "signal-noise",
-      "name": "Signal / Noise",
+      "slug": "advisor-analyzer",
+      "name": "Advisor Analyzer",
       "status": "Live",
       "status_class": "live",
       "has_detail": true,
       "external": true,
-      "thumb": "products/signal-noise-app.png",
+      "thumb": "products/advisor-analyzer-app.png",
       "thumb_kind": "shot",
       "cta_card": "Open the board",
       "card_tagline": "Who actually calls it right.",
       "card_desc": "More than 8,000 market calls scored against reality, across more than 90 big-name forecasters, so you know whose calls to trust.",
-      "shot": "products/signal-noise-app.png",
+      "shot": "products/advisor-analyzer-app.png",
       "shot_kind": "shot",
-      "meta_desc": "Signal / Noise scores more than 8,000 market calls from more than 90 big-name forecasters against reality, every rating cited, so you know whose calls to trust.",
-      "og_image": "products/og-signal-noise.png",
+      "meta_desc": "Advisor Analyzer scores more than 8,000 market calls from more than 90 big-name forecasters against reality, every rating cited, so you know whose calls to trust.",
+      "og_image": "products/og-advisor-analyzer.png",
       "tagline": "Who actually calls it right.",
       "sub": "More than 8,000 market calls scored against reality, so you know whose calls to trust.",
       "h2": "Track records, <span class='g'>not talking points</span>.",
       "paras": [
-        "Financial forecasters make bold calls every week. Signal / Noise scores those calls against what actually happened, so the loudest voice is not automatically the one you follow.",
+        "Financial forecasters make bold calls every week. Advisor Analyzer scores those calls against what actually happened, so the loudest voice is not automatically the one you follow.",
         "More than 90 big-name forecasters, more than 8,000 calls, every rating tied to a cited source. The strongest track records surface as signal. The rest is noise. New calls are graded every day."
       ],
       "feats": [
@@ -157,11 +157,11 @@
           "A clear read on whose calls have earned trust."
         ]
       ],
-      "words": "SIGNAL,NOISE,ACCURACY,FORECASTS,TRACK RECORD",
+      "words": "ADVISOR,ANALYZER,SIGNAL,NOISE,TRACK RECORD",
       "cta_href": "https://advisor-analyzer.netlify.app",
       "cta_label": "Open the Live Board",
       "cta_k": "Live",
-      "cta_title": "Signal / Noise is <span class='g'>live</span>.",
+      "cta_title": "Advisor Analyzer is <span class='g'>live</span>.",
       "cta_lede": "The board is public and free to read. New calls are graded and added every day.",
       "href": "https://advisor-analyzer.netlify.app"
     },
@@ -406,54 +406,6 @@
       "cta_lede": "KnowEx is in testing and in daily use inside the studio. Reach out to try it as we open it up."
     },
     {
-      "slug": "un-chipped",
-      "name": "Un-Chipped",
-      "status": "In Development",
-      "status_class": "",
-      "has_detail": true,
-      "external": false,
-      "thumb": "products/un-chipped.svg",
-      "thumb_kind": "tile",
-      "cta_card": "View project",
-      "card_tagline": "The last family off the network.",
-      "card_desc": "An AI-generated sci-fi comedy series. It is 2065, most of the world is wired into one neural net, and one stubborn family refuses the chip.",
-      "shot": "products/un-chipped.svg",
-      "shot_kind": "tile",
-      "meta_desc": "Un-Chipped is an AI-generated adult sci-fi comedy series about the one family in 2065 that refuses the chip. In development at LionRose.",
-      "og_image": "products/og-un-chipped.png",
-      "tagline": "The last family off the network.",
-      "sub": "An AI-generated adult comedy series about the one family that refuses the chip.",
-      "h2": "Comedy from the <span class='g'>offline</span> side of 2065.",
-      "paras": [
-        "In 2065, more than half the world is chipped into an always-on neural network. Un-Chipped follows the holdout family who never plugged in, and everything that goes sideways because of it.",
-        "The series is made in our studio on an AI production pipeline, from look development to final cut. It is mastered for widescreen, with vertical cuts built in from the start."
-      ],
-      "feats": [
-        [
-          "Original series",
-          "Adult sci-fi comedy built from an original treatment."
-        ],
-        [
-          "AI production pipeline",
-          "Generated visuals, voice, and music, cut by a veteran TV editor."
-        ],
-        [
-          "Wide and vertical",
-          "Mastered 16x9 with 9x16 cuts planned in."
-        ],
-        [
-          "Made in the studio",
-          "Developed and produced by LionRose."
-        ]
-      ],
-      "words": "UN-CHIPPED,2065,OFFLINE,COMEDY,SERIES",
-      "cta_href": "mailto:info@lionrose.ai?subject=Un-Chipped",
-      "cta_label": "Get in Touch",
-      "cta_k": "In Development",
-      "cta_title": "Want to follow <span class='g'>the family</span>?",
-      "cta_lede": "Un-Chipped is in development. Reach out about partnership, distribution, or to follow along."
-    },
-    {
       "slug": "predictor",
       "name": "Predictor",
       "status": "In Development",
@@ -550,6 +502,150 @@
       "cta_lede": "Binrunner is in testing. Reach out if you want to follow the build."
     },
     {
+      "slug": "flight-deck",
+      "name": "Flight Deck",
+      "status": "In Testing",
+      "status_class": "beta",
+      "has_detail": true,
+      "external": false,
+      "thumb": "products/flight-deck.svg",
+      "thumb_kind": "tile",
+      "cta_card": "View project",
+      "card_tagline": "Every clip sorted. Every post on schedule.",
+      "card_desc": "One board for a content studio. AI sorts incoming photos and video into the right project, then the same board builds, schedules and publishes the posts.",
+      "shot": "products/flight-deck.svg",
+      "shot_kind": "tile",
+      "meta_desc": "Flight Deck is a control board for a content studio: AI sorts photos and video into the right project, then builds, schedules and publishes the posts. In testing at LionRose.",
+      "og_image": "products/og-flight-deck.png",
+      "tagline": "Every clip sorted. Every post on schedule.",
+      "sub": "AI sorts the footage. One board builds, schedules and publishes the posts.",
+      "h2": "From the camera roll <span class='g'>to the feed</span>.",
+      "paras": [
+        "Flight Deck is the control board for a content studio. Photos and video come in from every camera and phone. AI vision tags each one and sorts it into the project it belongs to, so nothing sits in a folder waiting to be found.",
+        "From the same board, posts are built, queued and published on a schedule across social and stock platforms. A panel of warning lights shows what is healthy and what needs a decision. It runs every day inside LionRose and is still in testing."
+      ],
+      "feats": [
+        [
+          "Sorts the footage",
+          "New photos and video are tagged and filed to the right project."
+        ],
+        [
+          "One decision queue",
+          "Approve, hide or reclassify from a single list."
+        ],
+        [
+          "Posts on schedule",
+          "Posts are prepared for each platform and published on time."
+        ],
+        [
+          "Warning lights",
+          "A lamp panel shows the moment an upload or a post fails."
+        ]
+      ],
+      "words": "FLIGHT DECK,FOOTAGE,SORT,SCHEDULE,POST",
+      "cta_href": "mailto:info@lionrose.ai?subject=Flight%20Deck",
+      "cta_label": "Start a Conversation",
+      "cta_k": "In Testing",
+      "cta_title": "Used every day, <span class='g'>still in testing</span>.",
+      "cta_lede": "Flight Deck runs every day inside LionRose while we keep testing it. Reach out if you want to follow the build."
+    },
+    {
+      "slug": "motu",
+      "name": "MOTU",
+      "status": "In Testing",
+      "status_class": "beta",
+      "has_detail": true,
+      "external": false,
+      "thumb": "products/motu.svg",
+      "thumb_kind": "tile",
+      "cta_card": "View project",
+      "card_tagline": "One panel for the whole house.",
+      "card_desc": "A home control console built like a cockpit overhead panel. Internet rules, power, storage, backups and connection speed on one screen, with every switch behind a PIN.",
+      "shot": "products/motu.svg",
+      "shot_kind": "tile",
+      "meta_desc": "MOTU is a home control console built like a cockpit overhead panel: internet rules, power, storage, backups and connection speed on one screen. In testing at LionRose.",
+      "og_image": "products/og-motu.png",
+      "tagline": "One panel for the whole house.",
+      "sub": "Internet rules, power, storage, backups and speed on one screen.",
+      "h2": "The house, <span class='g'>on one panel</span>.",
+      "paras": [
+        "MOTU puts the systems that run a home on one panel. One switch sets the internet rules for a school night, with a timed bypass for homework. Lamps show power, storage and backup health at a glance.",
+        "Nothing changes without a PIN, and the heavy actions sit under a guarded cover that takes two clicks. One small server runs it, and any Mac, phone or browser in the house can open it. It is in daily use and still in testing."
+      ],
+      "feats": [
+        [
+          "School night switch",
+          "Block, allow or automatic internet rules, with a timed homework bypass."
+        ],
+        [
+          "Health at a glance",
+          "Power, storage and backup status as warning lights."
+        ],
+        [
+          "Guarded actions",
+          "Every change needs a PIN. The heavy ones take two clicks."
+        ],
+        [
+          "Every screen",
+          "One server. Any Mac, phone or browser in the house."
+        ]
+      ],
+      "words": "MOTU,HOME,CONTROL,PANEL,STATUS",
+      "cta_href": "mailto:info@lionrose.ai?subject=MOTU",
+      "cta_label": "Start a Conversation",
+      "cta_k": "In Testing",
+      "cta_title": "Used every day, <span class='g'>still in testing</span>.",
+      "cta_lede": "MOTU runs every day while we keep testing it. Reach out if you want to follow the build."
+    },
+    {
+      "slug": "parrhesia",
+      "name": "Parrhesia",
+      "status": "In Development",
+      "status_class": "",
+      "has_detail": true,
+      "external": false,
+      "thumb": "products/parrhesia.svg",
+      "thumb_kind": "tile",
+      "cta_card": "View project",
+      "card_tagline": "Every recommendation, checked.",
+      "card_desc": "A knowledge base and review agent for investment adviser practices. It helps write client profiles, scores risk, and checks each recommendation against the rules before it reaches a client.",
+      "shot": "products/parrhesia.svg",
+      "shot_kind": "tile",
+      "meta_desc": "Parrhesia is a knowledge base and review agent for investment adviser practices: client profiles, risk scores, and a review gate for every recommendation. Software in development at LionRose.",
+      "og_image": "products/og-parrhesia.png",
+      "tagline": "Every recommendation, checked.",
+      "sub": "A knowledge base and a review gate for investment adviser practices.",
+      "h2": "Checked before it <span class='g'>goes out</span>.",
+      "paras": [
+        "Parrhesia is software for an investment adviser practice. It holds the practice's knowledge base, from regulation to its own written values, and helps draft client profiles and risk scores from a structured intake.",
+        "Before a recommendation goes out, a review gate checks it against the client's profile, the practice's rules, and the law and ethics that apply. Recommendations from other AI tools get the same review. Parrhesia is software in development. It is not an offer of investment advice."
+      ],
+      "feats": [
+        [
+          "Knowledge base",
+          "Regulation, rules and the practice's own values in one source."
+        ],
+        [
+          "Client profiles",
+          "A structured intake becomes a profile and a risk score."
+        ],
+        [
+          "Review gate",
+          "Each recommendation passes a twelve-point check first."
+        ],
+        [
+          "Checks other AI",
+          "Advice from any tool gets the same review."
+        ]
+      ],
+      "words": "PARRHESIA,REVIEW,RISK,PROFILE,GATE",
+      "cta_href": "mailto:info@lionrose.ai?subject=Parrhesia",
+      "cta_label": "Start a Conversation",
+      "cta_k": "In Development",
+      "cta_title": "The gate is <span class='g'>being built</span>.",
+      "cta_lede": "Parrhesia is software in active development. Reach out if you want to follow the build."
+    },
+    {
       "slug": "collector",
       "name": "Collector",
       "status": "In Development",
@@ -609,7 +705,7 @@
       "thumb_kind": "shot",
       "cta_card": "Visit the site",
       "card_tagline": "The last ones still standing.",
-      "card_desc": "An art photography project documenting the payphones that remain. More than 300 photographed and mapped across America and beyond, with new finds sent in by the public."
+      "card_desc": "An art and history project, and an alternate reality game. More than 300 of the last payphones photographed and mapped across America and beyond, with new finds sent in by the public."
     }
   ]
 }
