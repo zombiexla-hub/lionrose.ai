@@ -61,12 +61,12 @@
       "status_class": "live",
       "has_detail": false,
       "external": true,
-      "href": "https://free-money-finder.netlify.app",
+      "href": "https://free-money-finder.org",
       "thumb": "products/fmf-app.png",
       "thumb_kind": "shot",
       "cta_card": "Open the app",
       "card_tagline": "The money you're already owed.",
-      "card_desc": "Billions in cash, benefits, and scholarships go unclaimed every year. We surface the verified programs you qualify for, free. No fees, no data sales, no catch."
+      "card_desc": "Billions in cash, benefits, and scholarships go unclaimed every year. We surface the verified programs you qualify for, from more than 3,800 on file, free. No fees, no data sales, no catch."
     },
     {
       "slug": "verity",
@@ -79,17 +79,17 @@
       "thumb_kind": "tile",
       "cta_card": "View project",
       "card_tagline": "Three priorities. Every night.",
-      "card_desc": "An AI chief of staff that reads your projects, calendar, and email, then delivers a two-minute brief with tomorrow's three priorities.",
+      "card_desc": "An AI chief of staff that reads your projects, calendar, and email, delivers a two-minute brief with tomorrow's three priorities, then lays the day out in time blocks you can move by hand.",
       "shot": "products/verity.svg",
       "shot_kind": "tile",
-      "meta_desc": "Verity is an AI chief of staff that reads your projects, calendar, and email, then delivers a two-minute brief with tomorrow's three priorities. Used every day at LionRose and still in testing.",
+      "meta_desc": "Verity is an AI chief of staff that reads your projects, calendar, and email, delivers a two-minute brief with tomorrow's three priorities, and plans the day in time blocks. Used every day at LionRose and still in testing.",
       "og_image": "products/og-verity.png",
       "tagline": "Three priorities. Every night.",
-      "sub": "Reads your projects, calendar, and email, then hands you tomorrow's three priorities in a two-minute brief.",
+      "sub": "Reads your projects, calendar, and email, hands you tomorrow's three priorities, then plans the day around them.",
       "h2": "Every night, the <span class='g'>right three</span>.",
       "paras": [
         "Verity is an AI chief of staff. Each evening it reads every project, the next day's calendar, and the inbox, then picks the three things that matter most tomorrow. Everything else stays visible, but off the critical path.",
-        "It leads with whatever is waiting on you, names anything that has gone stale, and keeps the whole picture in one source of truth. It is used every day inside LionRose and is still in testing."
+        "A Day Board turns that list into time blocks across the next five days. Move any block by hand when the day changes. Verity leads with whatever is waiting on you and names anything that has gone stale. It is used every day inside LionRose and is still in testing."
       ],
       "feats": [
         [
@@ -101,15 +101,15 @@
           "Projects, calendar, and email in one pass."
         ],
         [
-          "Blockers first",
-          "What only you can unblock leads every brief."
+          "Day Board",
+          "Tasks placed in time blocks you can move by hand."
         ],
         [
-          "Stale gets named",
-          "Work that stops moving is called out by name."
+          "Blockers first",
+          "What only you can unblock leads every brief."
         ]
       ],
-      "words": "VERITY,CHIEF OF STAFF,PRIORITIES,BRIEF,FOCUS",
+      "words": "VERITY,CHIEF OF STAFF,PRIORITIES,BRIEF,DAY BOARD",
       "cta_href": "mailto:info@lionrose.ai?subject=Verity",
       "cta_label": "Get in Touch",
       "cta_k": "In Testing",
@@ -119,25 +119,25 @@
     {
       "slug": "signal-noise",
       "name": "Signal / Noise",
-      "status": "Beta",
-      "status_class": "beta",
+      "status": "Live",
+      "status_class": "live",
       "has_detail": true,
-      "external": false,
+      "external": true,
       "thumb": "products/signal-noise-app.png",
       "thumb_kind": "shot",
-      "cta_card": "View project",
+      "cta_card": "Open the board",
       "card_tagline": "Who actually calls it right.",
-      "card_desc": "Hundreds of market predictions scored against reality, across dozens of big-name forecasters, so you know whose calls to trust.",
+      "card_desc": "More than 8,000 market calls scored against reality, across more than 90 big-name forecasters, so you know whose calls to trust.",
       "shot": "products/signal-noise-app.png",
       "shot_kind": "shot",
-      "meta_desc": "Signal / Noise scores hundreds of market predictions from dozens of big-name forecasters against reality, every rating cited, so you know whose calls to trust.",
+      "meta_desc": "Signal / Noise scores more than 8,000 market calls from more than 90 big-name forecasters against reality, every rating cited, so you know whose calls to trust.",
       "og_image": "products/og-signal-noise.png",
       "tagline": "Who actually calls it right.",
-      "sub": "Hundreds of market predictions scored against reality, so you know whose calls to trust.",
+      "sub": "More than 8,000 market calls scored against reality, so you know whose calls to trust.",
       "h2": "Track records, <span class='g'>not talking points</span>.",
       "paras": [
         "Financial forecasters make bold calls every week. Signal / Noise scores those calls against what actually happened, so the loudest voice is not automatically the one you follow.",
-        "Dozens of big-name forecasters, thousands of predictions, every rating tied to a cited source. The strongest track records surface as signal. The rest is noise."
+        "More than 90 big-name forecasters, more than 8,000 calls, every rating tied to a cited source. The strongest track records surface as signal. The rest is noise. New calls are graded every day."
       ],
       "feats": [
         [
@@ -145,7 +145,7 @@
           "Every prediction checked against the outcome."
         ],
         [
-          "Dozens of forecasters",
+          "90+ forecasters",
           "Big names tracked side by side on one board."
         ],
         [
@@ -158,11 +158,12 @@
         ]
       ],
       "words": "SIGNAL,NOISE,ACCURACY,FORECASTS,TRACK RECORD",
-      "cta_href": "mailto:info@lionrose.ai?subject=Signal%20/%20Noise%20beta",
-      "cta_label": "Request Beta Access",
-      "cta_k": "Private Beta",
-      "cta_title": "Signal / Noise is in <span class='g'>private beta</span>.",
-      "cta_lede": "The platform is live in a closed beta while we finish the public rollout. Reach out to get early access."
+      "cta_href": "https://advisor-analyzer.netlify.app",
+      "cta_label": "Open the Live Board",
+      "cta_k": "Live",
+      "cta_title": "Signal / Noise is <span class='g'>live</span>.",
+      "cta_lede": "The board is public and free to read. New calls are graded and added every day.",
+      "href": "https://advisor-analyzer.netlify.app"
     },
     {
       "slug": "book-keepr",
@@ -359,8 +360,8 @@
     {
       "slug": "knowex",
       "name": "KnowEx",
-      "status": "In Development",
-      "status_class": "",
+      "status": "In Testing",
+      "status_class": "beta",
       "has_detail": true,
       "external": false,
       "thumb": "products/knowex.svg",
@@ -370,7 +371,7 @@
       "card_desc": "An AI learning system that captures every book you read or hear, then teaches and tests you on it, by voice, on your schedule.",
       "shot": "products/knowex.svg",
       "shot_kind": "tile",
-      "meta_desc": "KnowEx is an AI learning system that captures every book you read or hear, then teaches and tests you on it by voice. In development at LionRose.",
+      "meta_desc": "KnowEx is an AI learning system that captures every book you read or hear, then teaches and tests you on it by voice. In testing at LionRose.",
       "og_image": "products/og-knowex.png",
       "tagline": "Read it once. Keep it for good.",
       "sub": "Captures every book you read or hear, then teaches and tests you on it by voice.",
@@ -400,9 +401,9 @@
       "words": "KNOWEX,LEARN,RECALL,QUIZ,LIBRARY",
       "cta_href": "mailto:info@lionrose.ai?subject=KnowEx",
       "cta_label": "Get Early Access",
-      "cta_k": "Early Access",
+      "cta_k": "In Testing",
       "cta_title": "Learn it <span class='g'>for good</span>.",
-      "cta_lede": "KnowEx is in active development. Reach out to try it as we open it up."
+      "cta_lede": "KnowEx is in testing and in daily use inside the studio. Reach out to try it as we open it up."
     },
     {
       "slug": "un-chipped",
@@ -503,24 +504,24 @@
     {
       "slug": "binrunner",
       "name": "Binrunner",
-      "status": "In Development",
-      "status_class": "",
+      "status": "In Testing",
+      "status_class": "beta",
       "has_detail": true,
       "external": false,
       "thumb": "products/binrunner.svg",
       "thumb_kind": "tile",
       "cta_card": "View project",
       "card_tagline": "An assistant editor that never sleeps.",
-      "card_desc": "An assistant editor agent and a full Avid Media Composer MCP, so an AI can work your bins, media and turnovers. Other platforms coming soon.",
+      "card_desc": "An assistant editor agent and a full Avid Media Composer MCP, so an AI can work your bins, media and turnovers, and find a shot or a line by description. Other platforms coming soon.",
       "shot": "products/binrunner.svg",
       "shot_kind": "tile",
-      "meta_desc": "Binrunner is an assistant editor agent and a full Avid Media Composer MCP. In development at LionRose, with other platforms coming soon.",
+      "meta_desc": "Binrunner is an assistant editor agent and a full Avid Media Composer MCP, with search by picture and by speech. In testing at LionRose, with other platforms coming soon.",
       "og_image": "products/og-binrunner.png",
       "tagline": "An assistant editor that never sleeps.",
       "sub": "An assistant editor agent and a full Avid MCP, built for the edit bay.",
       "h2": "Your assistant editor, <span class='g'>on call</span>.",
       "paras": [
-        "Binrunner is an assistant editor agent. It checks bins, preps media and builds turnover packages, so editors spend their time on the story.",
+        "Binrunner is an assistant editor agent. It checks bins, preps media and builds turnover packages, so editors spend their time on the story. Describe a shot or a line, and it finds the footage.",
         "Under the agent sits a full Avid Media Composer MCP, so any AI tool can work with your projects through one safe door. Other editing platforms are coming soon."
       ],
       "feats": [
@@ -533,20 +534,82 @@
           "Every Media Composer tool available to your AI."
         ],
         [
-          "Safe by design",
-          "Guards run before anything is written to a bin."
+          "Search by picture or speech",
+          "Describe a shot or a line and it finds the footage."
         ],
         [
-          "More platforms soon",
-          "Other editing systems are on the way."
+          "Safe by design",
+          "Guards run before anything is written to a bin."
         ]
       ],
       "words": "BINRUNNER,AVID,BINS,TURNOVER,MCP",
       "cta_href": "mailto:info@lionrose.ai?subject=Binrunner",
       "cta_label": "Start a Conversation",
-      "cta_k": "In Development",
+      "cta_k": "In Testing",
       "cta_title": "An assistant editor, <span class='g'>always ready</span>.",
-      "cta_lede": "Binrunner is in active development. Reach out if you want to follow the build."
+      "cta_lede": "Binrunner is in testing. Reach out if you want to follow the build."
+    },
+    {
+      "slug": "collector",
+      "name": "Collector",
+      "status": "In Development",
+      "status_class": "",
+      "has_detail": true,
+      "external": false,
+      "thumb": "products/collector.svg",
+      "thumb_kind": "tile",
+      "cta_card": "View project",
+      "card_tagline": "Know what you own. Know what it's worth.",
+      "card_desc": "An AI inventory for collectors. Cards, comics and books go into one record, every purchase is matched to its item, and every value carries a dated source.",
+      "shot": "products/collector.svg",
+      "shot_kind": "tile",
+      "meta_desc": "Collector is an AI inventory for collectors: one record for cards, comics and books, every purchase matched to its item, and every value backed by a dated source. In development at LionRose.",
+      "og_image": "products/og-collector.png",
+      "tagline": "Know what you own. Know what it's worth.",
+      "sub": "One record for every card, comic and book, with a dated source behind every value.",
+      "h2": "A collection you can <span class='g'>account for</span>.",
+      "paras": [
+        "Collector keeps one inventory for everything you collect. Scan an item and it lands in the record with its set, year and condition. Sealed packs are logged before they are opened, so the history of every piece stays intact.",
+        "Purchases are captured as they arrive and matched to the items they contain. No value goes in without a dated source, so the number on the page is one you can defend to a buyer or an insurer."
+      ],
+      "feats": [
+        [
+          "One inventory",
+          "Cards, comics, books and sealed packs in one record."
+        ],
+        [
+          "Every buy matched",
+          "Purchases are captured and tied to the items they contain."
+        ],
+        [
+          "Sourced values",
+          "No value without a dated source behind it."
+        ],
+        [
+          "Ready to sell",
+          "An item moves to a sale listing with its history attached."
+        ]
+      ],
+      "words": "COLLECTOR,INVENTORY,CARDS,COMICS,VALUE",
+      "cta_href": "mailto:info@lionrose.ai?subject=Collector",
+      "cta_label": "Start a Conversation",
+      "cta_k": "In Development",
+      "cta_title": "Every piece, <span class='g'>on the record</span>.",
+      "cta_lede": "Collector is in active development. Reach out if you want to follow the build."
+    },
+    {
+      "slug": "last-payphone",
+      "name": "Last Payphone",
+      "status": "Live",
+      "status_class": "live",
+      "has_detail": false,
+      "external": true,
+      "href": "https://lastpayphone.net",
+      "thumb": "products/last-payphone-app.jpg",
+      "thumb_kind": "shot",
+      "cta_card": "Visit the site",
+      "card_tagline": "The last ones still standing.",
+      "card_desc": "An art photography project documenting the payphones that remain. More than 300 photographed and mapped across America and beyond, with new finds sent in by the public."
     }
   ]
 }
