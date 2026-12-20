@@ -3,7 +3,8 @@
   "section": {
     "k": "What We're Building",
     "title": "Products coming out of our <span class=\"g\">studio</span> right now.",
-    "lede": "We don't just build AI for our clients. We build it for the real world. These are the products coming out of our studio right now. Click any card to open the app or see how it works."
+    "lede": "We don't just build AI for our clients. We build it for the real world. These are the products coming out of our studio right now. Click any card to open the app or see how it works.",
+    "watch_k": "Watch"
   },
   "products": [
     {
@@ -66,7 +67,9 @@
       "thumb_kind": "shot",
       "cta_card": "Open the app",
       "card_tagline": "The money you're already owed.",
-      "card_desc": "Billions in cash, benefits, and scholarships go unclaimed every year. We surface the verified programs you qualify for, from more than 3,800 on file, free. No fees, no data sales, no catch."
+      "card_desc": "Billions in cash, benefits, and scholarships go unclaimed every year. We surface the verified programs you qualify for, from more than 3,800 on file, free. No fees, no data sales, no catch.",
+      "video": "products/video/free-money-finder-promo.mp4",
+      "video_poster": "products/video/free-money-finder-promo.jpg"
     },
     {
       "slug": "verity",
@@ -114,7 +117,9 @@
       "cta_label": "Get in Touch",
       "cta_k": "In Testing",
       "cta_title": "Used every day, <span class='g'>still in testing</span>.",
-      "cta_lede": "Verity runs every day inside LionRose while we keep testing and refining it. It is not available outside the studio yet."
+      "cta_lede": "Verity runs every day inside LionRose while we keep testing and refining it. It is not available outside the studio yet.",
+      "video": "products/video/verity-promo.mp4",
+      "video_poster": "products/video/verity-promo.jpg"
     },
     {
       "slug": "advisor-analyzer",

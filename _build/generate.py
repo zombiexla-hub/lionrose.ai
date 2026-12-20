@@ -85,7 +85,7 @@ DETAIL = '''<!DOCTYPE html>
   </div>
 </section>
 
-<div class="divider"><span class="ln"></span><span class="tag">// What It Does</span><span class="ln r"></span></div>
+{video_block}<div class="divider"><span class="ln"></span><span class="tag">// What It Does</span><span class="ln r"></span></div>
 <section id="does">
   <div class="wrap reveal">
     <div class="cards">
@@ -132,17 +132,39 @@ def card(p):
             '      </a>') % (href, attrs, p["thumb"], p["name"], p["name"], stcls,
                             p["status"], p["card_tagline"], p["card_desc"], p["cta_card"])
 
+def video_tag(p):
+    return ('<video src="%s" poster="%s" autoplay muted loop playsinline preload="metadata" '
+            'aria-label="%s promo video"></video>') % (p["video"], p["video_poster"], p["name"])
+
+def vid_tile(p):
+    stcls = " " + p["status_class"] if p.get("status_class") else ""
+    if p.get("external"):
+        href = p["href"]; attrs = ' target="_blank" rel="noopener"'
+    else:
+        href = "p-%s.html" % p["slug"]; attrs = ""
+    return ('      <div class="vid">\n'
+            '        %s\n'
+            '        <div class="body">\n'
+            '          <div class="top"><h3 class="dc">%s</h3><span class="st%s">%s</span></div>\n'
+            '          <div class="tg">%s</div>\n'
+            '          <a class="golink" href="%s"%s>%s &#8599;</a>\n'
+            '        </div>\n'
+            '      </div>') % (video_tag(p), p["name"], stcls, p["status"], p["card_tagline"], href, attrs, p["cta_card"])
+
 def build_section():
     s = DATA["section"]
     cards = "\n".join(card(p) for p in DATA["products"])
+    vp = [p for p in DATA["products"] if p.get("video")]
+    vids = ('    <div class="vids">\n%s\n    </div>\n' % "\n".join(vid_tile(p) for p in vp)) if vp else ''
     return ('<section id="building">\n'
             '  <div class="wrap reveal">\n'
             '    <span class="k"><i></i>%s</span>\n'
             '    <h2 class="title">%s</h2>\n'
             '    <p class="lede">%s</p>\n'
+            '%s'
             '    <div class="cards">\n%s\n    </div>\n'
             '  </div>\n'
-            '</section>') % (s["k"], s["title"], s["lede"], cards)
+            '</section>') % (s["k"], s["title"], s["lede"], vids, cards)
 
 def build_detail(p):
     url = "%s/p-%s.html" % (BASE, p["slug"])
@@ -152,11 +174,16 @@ def build_detail(p):
         style = ' style="margin-top:1rem;"' if i else ''
         plist.append('<p class="lede"%s>%s</p>' % (style, t))
     paras = "\n        ".join(plist)
+    video_block = ''
+    if p.get("video"):
+        video_block = ('<div class="divider"><span class="ln"></span><span class="tag">// %s</span><span class="ln r"></span></div>\n'
+            '<section id="watch">\n  <div class="wrap reveal">\n    <div class="vids one"><div class="vid">%s</div></div>\n  </div>\n</section>\n\n'
+            ) % (DATA["section"].get("watch_k", "Watch"), video_tag(p))
     feats = "\n      ".join('<div class="card"><h3 class="dc">%s</h3><p>%s</p></div>' % (ft, fd) for ft, fd in p["feats"])
     return DETAIL.format(name=p["name"], seo=seo, words=p["words"], tagline=p["tagline"],
         sub=p["sub"], shot=p["shot"], status=p["status"], h2=p["h2"], paras=paras, feats=feats,
         cta_href=p["cta_href"], cta_label=p["cta_label"], cta_k=p["cta_k"],
-        cta_title=p["cta_title"], cta_lede=p["cta_lede"])
+        cta_title=p["cta_title"], cta_lede=p["cta_lede"], video_block=video_block)
 
 def main():
     # detail pages
