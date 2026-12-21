@@ -21,15 +21,6 @@
     el.addEventListener('mouseleave',function(){clearInterval(iv);el.textContent=target;});
   });
 
-  /* client logos: upgrade text -> logo image if it loads, else keep decode wordmark */
-  document.querySelectorAll('.client[data-domain]').forEach(function(el){
-    var dom=el.getAttribute('data-domain'), name=(el.textContent||'').trim();
-    var img=new Image();
-    img.onload=function(){ if(img.naturalWidth<8)return; el.textContent=''; img.alt=name; el.appendChild(img); };
-    img.onerror=function(){/* keep wordmark */};
-    img.src='https://logo.clearbit.com/'+dom;
-  });
-
   /* decode hero canvas (any .hero canvas). data-words = comma list, else default services */
   document.querySelectorAll('.hero canvas').forEach(function(c){
     var ctx=c.getContext('2d');

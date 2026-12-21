@@ -1,4 +1,6 @@
 [build]
+  # Stops the publish if a page loads fonts or code from an outside company (added 2026-12-21).
+  command = "! grep -rIlE 'fonts\\.googleapis\\.com|fonts\\.gstatic\\.com|cdnjs\\.cloudflare\\.com|cdn\\.jsdelivr\\.net|unpkg\\.com|logo\\.clearbit\\.com' --include=*.html --include=*.css --include=*.js --exclude-dir=node_modules --exclude-dir=.git ."
   publish = "."
 
 [[redirects]]
