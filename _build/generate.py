@@ -106,7 +106,7 @@ DETAIL = '''<!DOCTYPE html>
 
 <footer>
   <div class="status"><span>SYSTEM: LIONROSE // STUDIO</span><span>//</span><span>PRODUCT: {name}</span><span>//</span><span>STATUS: <span class="on">{status}</span></span></div>
-  <div class="fnav"><a href="index.html">Home</a><a href="index.html#building">Products</a><a href="web.html">Web Development</a><a href="hr.html">Human Resources</a><a href="media.html">Media</a><a href="production.html">Production</a><a href="https://www.linkedin.com/company/lionrose-ai/" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="fnav"><a href="index.html">Home</a><a href="index.html#building">Products</a><a href="web.html">Web Development</a><a href="hr.html">Human Resources</a><a href="media.html">Media</a><a href="production.html">Production</a><a href="https://www.linkedin.com/company/lionrose-ai/" target="_blank" rel="noopener">LinkedIn</a><a href="privacy.html">Privacy</a></div>
   <div class="fname">LionRose Entertainment Inc.</div>
 </footer>
 
