@@ -74,7 +74,7 @@
     {
       "slug": "verity",
       "name": "Verity",
-      "status": "In Testing",
+      "status": "Coming Soon",
       "status_class": "beta",
       "has_detail": true,
       "external": false,
@@ -85,14 +85,14 @@
       "card_desc": "An AI chief of staff that reads your projects, calendar, and email, delivers a two-minute brief with tomorrow's three priorities, then lays the day out in time blocks you can move by hand.",
       "shot": "products/verity.svg",
       "shot_kind": "tile",
-      "meta_desc": "Verity is an AI chief of staff that reads your projects, calendar, and email, delivers a two-minute brief with tomorrow's three priorities, and plans the day in time blocks. Used every day at LionRose and still in testing.",
+      "meta_desc": "Verity is an AI chief of staff that reads your projects, calendar, and email, delivers a two-minute brief with tomorrow's three priorities, and plans the day in time blocks. Used every day at LionRose. Coming soon.",
       "og_image": "products/og-verity.png",
       "tagline": "Three priorities. Every night.",
       "sub": "Reads your projects, calendar, and email, hands you tomorrow's three priorities, then plans the day around them.",
       "h2": "Every night, the <span class='g'>right three</span>.",
       "paras": [
         "Verity is an AI chief of staff. Each evening it reads every project, the next day's calendar, and the inbox, then picks the three things that matter most tomorrow. Everything else stays visible, but off the critical path.",
-        "A Day Board turns that list into time blocks across the next five days. Move any block by hand when the day changes. Verity leads with whatever is waiting on you and names anything that has gone stale. It is used every day inside LionRose and is still in testing."
+        "A Day Board turns that list into time blocks across the next five days. Move any block by hand when the day changes. Verity leads with whatever is waiting on you and names anything that has gone stale. It runs every day inside LionRose and is coming soon."
       ],
       "feats": [
         [
@@ -113,11 +113,11 @@
         ]
       ],
       "words": "VERITY,CHIEF OF STAFF,PRIORITIES,BRIEF,DAY BOARD",
-      "cta_href": "mailto:info@lionrose.ai?subject=Verity",
-      "cta_label": "Get in Touch",
-      "cta_k": "In Testing",
-      "cta_title": "Used every day, <span class='g'>still in testing</span>.",
-      "cta_lede": "Verity runs every day inside LionRose while we keep testing and refining it. It is not available outside the studio yet.",
+      "cta_href": "mailto:info@lionrose.ai?subject=Verity%20coming%20soon",
+      "cta_label": "Get Notified",
+      "cta_k": "Coming Soon",
+      "cta_title": "Coming <span class='g'>soon</span>.",
+      "cta_lede": "Verity runs every day inside LionRose. It is coming soon. Email us and we will tell you when it opens.",
       "video": "products/video/verity-promo.mp4",
       "video_poster": "products/video/verity-promo.jpg"
     },
