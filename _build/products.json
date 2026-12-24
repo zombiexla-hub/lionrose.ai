@@ -479,7 +479,7 @@
       "h2": "Every job in the bay, <span class='g'>cut your way</span>.",
       "paras": [
         "Today Binrunner does the work of an assistant editor and a junior editor. It transcribes your interviews, recognizes what is in the picture, pulls selects, finds b-roll, and turns a paper cut or a topic into a rough assembly in Avid. Then it preps the online and exports the master.",
-        "What it can't bring is you. Binrunner already follows your house rules, from naming to track layout. Coming next: training it on your own cuts so it learns to edit the way you edit, then full rough cuts, and in time every job in the edit bay.",
+        "What it can't bring is you. Binrunner already follows your house rules, from naming to track layout. Coming soon: training it on your own cuts so it learns to edit the way you edit, then full rough cuts, and in time every job in the edit bay.",
         "It is an MCP server, so it works with Claude or any other MCP app. Other editing platforms are coming too. Not affiliated with or endorsed by Avid Technology, Inc."
       ],
       "feats": [
@@ -504,7 +504,7 @@
           "Dailies checks, group clips, versions, notes, cue sheets and legal logs."
         ],
         [
-          "Coming next: your style",
+          "Coming soon: your style",
           "Train it on your cuts, so it learns to edit the way you do."
         ]
       ],
