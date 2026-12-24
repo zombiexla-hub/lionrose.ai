@@ -179,6 +179,11 @@ def build_detail(p):
         video_block = ('<div class="divider"><span class="ln"></span><span class="tag">// %s</span><span class="ln r"></span></div>\n'
             '<section id="watch">\n  <div class="wrap reveal">\n    <div class="vids one"><div class="vid">%s</div></div>\n  </div>\n</section>\n\n'
             ) % (DATA["section"].get("watch_k", "Watch"), video_tag(p))
+    elif p.get("demo"):  # a widescreen demo with sound: detail page only, starts when the visitor presses play
+        video_block = ('<div class="divider"><span class="ln"></span><span class="tag">// %s</span><span class="ln r"></span></div>\n'
+            '<section id="watch">\n  <div class="wrap reveal">\n    <div class="vid demo"><video src="%s" poster="%s" controls playsinline preload="none" '
+            'aria-label="%s demo video"></video></div>\n  </div>\n</section>\n\n'
+            ) % (DATA["section"].get("watch_k", "Watch"), p["demo"], p["demo_poster"], p["name"])
     feats = "\n      ".join('<div class="card"><h3 class="dc">%s</h3><p>%s</p></div>' % (ft, fd) for ft, fd in p["feats"])
     return DETAIL.format(name=p["name"], seo=seo, words=p["words"], tagline=p["tagline"],
         sub=p["sub"], shot=p["shot"], status=p["status"], h2=p["h2"], paras=paras, feats=feats,

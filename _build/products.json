@@ -461,50 +461,52 @@
     {
       "slug": "binrunner",
       "name": "Binrunner",
-      "status": "In Testing",
+      "status": "Beta",
       "status_class": "beta",
       "has_detail": true,
       "external": false,
       "thumb": "products/binrunner.svg",
       "thumb_kind": "tile",
-      "cta_card": "View project",
+      "cta_card": "Watch the demo",
       "card_tagline": "An assistant editor that never sleeps.",
-      "card_desc": "An assistant / junior editor agent and a full Avid Media Composer MCP. It builds bins and sequences, groups clips, pulls selects, preps media, checks sequences, makes outputs, and finds any shot or line by description. Other platforms coming soon!",
+      "card_desc": "A free, open source assistant editor for Avid Media Composer, run by your AI agent. It checks dailies, pulls selects, groups clips, versions cuts, and finds any shot or line by description. Other platforms coming soon!",
       "shot": "products/binrunner.svg",
       "shot_kind": "tile",
-      "meta_desc": "Binrunner is an assistant / junior editor agent and a full Avid Media Composer MCP: bins, sequences, groups, selects, outputs, and search by picture and speech. In testing at LionRose. Other platforms coming soon!",
+      "meta_desc": "Binrunner is a free, open source assistant editor for Avid Media Composer on macOS, run by your AI agent: dailies checks, pulls, group clips, cut versions, turnovers, and search by picture and speech. Beta.",
       "og_image": "products/og-binrunner.png",
       "tagline": "An assistant editor that never sleeps.",
-      "sub": "An assistant / junior editor agent and a full Avid MCP, built for the edit bay.",
+      "sub": "A free, open source assistant editor for Avid Media Composer on macOS, run by your AI agent.",
       "h2": "Your assistant editor, <span class='g'>on call</span>.",
       "paras": [
-        "Binrunner is an assistant / junior editor agent. It builds bins and sequences, groups clips, pulls selects, preps media, takes in notes, versions the cut and makes outputs, so editors spend their time on the story. Describe a shot or a line, and it finds the footage.",
-        "Under the agent sits a full Avid Media Composer MCP, so any AI tool can work with your projects. Other platforms coming soon! Not affiliated with or endorsed by Avid Technology, Inc."
+        "Binrunner takes on the assistant editor's jobs. It checks dailies, pulls selects, groups clips by sound, takes in notes, versions the cut and makes outputs, so editors spend their time on the story. Describe a shot or a line, and it finds the footage.",
+        "Under the hood is an MCP server for Avid Media Composer, so you can use it from Claude or any other MCP app. Other platforms coming soon! Not affiliated with or endorsed by Avid Technology, Inc."
       ],
       "feats": [
         [
-          "Assistant / junior editor agent",
-          "Builds bins and sequences, groups clips, pulls selects and makes outputs."
-        ],
-        [
-          "Full Avid MCP",
-          "Every Media Composer tool available to your AI."
+          "47 tools for Avid",
+          "Pulls, group clips, cut versions, notes, outputs, cue sheets and turnovers."
         ],
         [
           "Search by picture or speech",
           "Describe a shot or a line and it finds the footage."
         ],
         [
-          "Overnight checks",
-          "Checks the project while you sleep. The problem list is ready by morning."
+          "You approve every edit",
+          "It shows the plan first and backs up the bins before it changes them."
+        ],
+        [
+          "Works on a duplicate",
+          "It edits only the duplicate project you name. Your footage is not uploaded."
         ]
       ],
       "words": "BINRUNNER,AVID,BINS,TURNOVER,MCP",
-      "cta_href": "mailto:info@lionrose.ai?subject=Binrunner",
-      "cta_label": "Start a Conversation",
-      "cta_k": "In Testing",
-      "cta_title": "An assistant editor, <span class='g'>always ready</span>.",
-      "cta_lede": "Binrunner is in testing. Reach out if you want to follow the build."
+      "cta_href": "https://github.com/zombiexla-hub/binrunner",
+      "cta_label": "Get It on GitHub",
+      "cta_k": "Free and Open Source",
+      "cta_title": "It runs the bins. <span class='g'>You run the cut.</span>",
+      "cta_lede": "Binrunner is an early beta for macOS, tested on Media Composer 2026.8. The install steps are on GitHub. Something broke? Open an issue there, or write to info@lionrose.ai.",
+      "demo": "products/video/binrunner-demo.mp4",
+      "demo_poster": "products/video/binrunner-demo.jpg"
     },
     {
       "slug": "flight-deck",
