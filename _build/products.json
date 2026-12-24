@@ -467,7 +467,7 @@
       "external": false,
       "thumb": "products/binrunner.svg",
       "thumb_kind": "tile",
-      "cta_card": "View project",
+      "cta_card": "Watch the demo",
       "card_tagline": "Assistant editor. Junior editor. Mastering expert.",
       "card_desc": "An AI editor for Avid Media Composer. It transcribes footage, recognizes what is in the picture, finds selects and b-roll, builds rough assemblies, and preps the online and the master. Free and open source.",
       "shot": "products/binrunner.svg",
@@ -513,7 +513,9 @@
       "cta_label": "Get It on GitHub",
       "cta_k": "Free and Open Source",
       "cta_title": "Bring your <span class='g'>sensibilities</span>. It brings the hours.",
-      "cta_lede": "Binrunner is an early beta for macOS, tested on Media Composer 2026.8. The install steps are on GitHub. Something broke? Open an issue there, or write to info@lionrose.ai."
+      "cta_lede": "Binrunner is an early beta for macOS, tested on Media Composer 2026.8. The install steps are on GitHub. Something broke? Open an issue there, or write to info@lionrose.ai.",
+      "demo": "products/video/binrunner-demo.mp4",
+      "demo_poster": "products/video/binrunner-demo.jpg"
     },
     {
       "slug": "flight-deck",
