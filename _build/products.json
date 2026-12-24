@@ -467,7 +467,7 @@
       "external": false,
       "thumb": "products/binrunner.svg",
       "thumb_kind": "tile",
-      "cta_card": "Watch the demo",
+      "cta_card": "View project",
       "card_tagline": "An assistant editor that never sleeps.",
       "card_desc": "A free, open source assistant editor for Avid Media Composer, run by your AI agent. It checks dailies, pulls selects, groups clips, versions cuts, and finds any shot or line by description. Other platforms coming soon!",
       "shot": "products/binrunner.svg",
@@ -504,9 +504,7 @@
       "cta_label": "Get It on GitHub",
       "cta_k": "Free and Open Source",
       "cta_title": "It runs the bins. <span class='g'>You run the cut.</span>",
-      "cta_lede": "Binrunner is an early beta for macOS, tested on Media Composer 2026.8. The install steps are on GitHub. Something broke? Open an issue there, or write to info@lionrose.ai.",
-      "demo": "products/video/binrunner-demo.mp4",
-      "demo_poster": "products/video/binrunner-demo.jpg"
+      "cta_lede": "Binrunner is an early beta for macOS, tested on Media Composer 2026.8. The install steps are on GitHub. Something broke? Open an issue there, or write to info@lionrose.ai."
     },
     {
       "slug": "flight-deck",
