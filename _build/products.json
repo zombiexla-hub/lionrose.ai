@@ -468,42 +468,51 @@
       "thumb": "products/binrunner.svg",
       "thumb_kind": "tile",
       "cta_card": "View project",
-      "card_tagline": "An assistant editor that never sleeps.",
-      "card_desc": "A free, open source assistant editor for Avid Media Composer, run by your AI agent. It checks dailies, pulls selects, groups clips, versions cuts, and finds any shot or line by description. Other platforms coming soon!",
+      "card_tagline": "Assistant editor. Junior editor. Mastering expert.",
+      "card_desc": "An AI editor for Avid Media Composer. It transcribes footage, recognizes what is in the picture, finds selects and b-roll, builds rough assemblies, and preps the online and the master. Free and open source.",
       "shot": "products/binrunner.svg",
       "shot_kind": "tile",
-      "meta_desc": "Binrunner is a free, open source assistant editor for Avid Media Composer on macOS, run by your AI agent: dailies checks, pulls, group clips, cut versions, turnovers, and search by picture and speech. Beta.",
+      "meta_desc": "Binrunner is an AI assistant editor, junior editor and mastering expert for Avid Media Composer: transcription, image recognition, selects, b-roll search, rough assemblies, online prep and masters. Free, open source, in beta.",
       "og_image": "products/og-binrunner.png",
-      "tagline": "An assistant editor that never sleeps.",
-      "sub": "A free, open source assistant editor for Avid Media Composer on macOS, run by your AI agent.",
-      "h2": "Your assistant editor, <span class='g'>on call</span>.",
+      "tagline": "Assistant editor. Junior editor. Mastering expert.",
+      "sub": "An AI editor for Avid Media Composer. It works the footage from first transcript to final master, and you bring the taste.",
+      "h2": "Every job in the bay, <span class='g'>cut your way</span>.",
       "paras": [
-        "Binrunner takes on the assistant editor's jobs. It checks dailies, pulls selects, groups clips by sound, takes in notes, versions the cut and makes outputs, so editors spend their time on the story. Describe a shot or a line, and it finds the footage.",
-        "Under the hood is an MCP server for Avid Media Composer, so you can use it from Claude or any other MCP app. Other platforms coming soon! Not affiliated with or endorsed by Avid Technology, Inc."
+        "Today Binrunner does the work of an assistant editor and a junior editor. It transcribes your interviews, recognizes what is in the picture, pulls selects, finds b-roll, and turns a paper cut or a topic into a rough assembly in Avid. Then it preps the online and exports the master.",
+        "What it can't bring is you. Binrunner already follows your house rules, from naming to track layout. Coming next: training it on your own cuts so it learns to edit the way you edit, then full rough cuts, and in time every job in the edit bay.",
+        "It is an MCP server, so it works with Claude or any other MCP app. Other editing platforms are coming too. Not affiliated with or endorsed by Avid Technology, Inc."
       ],
       "feats": [
         [
-          "47 tools for Avid",
-          "Pulls, group clips, cut versions, notes, outputs, cue sheets and turnovers."
+          "Transcription",
+          "Interviews become searchable text on your own Mac. Find any line by what was said."
         ],
         [
-          "Search by picture or speech",
-          "Describe a shot or a line and it finds the footage."
+          "Image recognition",
+          "Describe a shot and it finds it, b-roll included."
         ],
         [
-          "You approve every edit",
-          "It shows the plan first and backs up the bins before it changes them."
+          "Selects and rough assemblies",
+          "Pulls bites by topic, or builds a sequence in Avid from your paper cut."
         ],
         [
-          "Works on a duplicate",
-          "It edits only the duplicate project you name. Your footage is not uploaded."
+          "Online and mastering",
+          "Cleans up the online copy, checks the conform, preps the sound turnover and exports the master."
+        ],
+        [
+          "The assistant editor's list",
+          "Dailies checks, group clips, versions, notes, cue sheets and legal logs."
+        ],
+        [
+          "Coming next: your style",
+          "Train it on your cuts, so it learns to edit the way you do."
         ]
       ],
-      "words": "BINRUNNER,AVID,BINS,TURNOVER,MCP",
+      "words": "BINRUNNER,AVID,TRANSCRIBE,SELECTS,B-ROLL,ASSEMBLY,ONLINE,MASTER",
       "cta_href": "https://github.com/zombiexla-hub/binrunner",
       "cta_label": "Get It on GitHub",
       "cta_k": "Free and Open Source",
-      "cta_title": "It runs the bins. <span class='g'>You run the cut.</span>",
+      "cta_title": "Bring your <span class='g'>sensibilities</span>. It brings the hours.",
       "cta_lede": "Binrunner is an early beta for macOS, tested on Media Composer 2026.8. The install steps are on GitHub. Something broke? Open an issue there, or write to info@lionrose.ai."
     },
     {
