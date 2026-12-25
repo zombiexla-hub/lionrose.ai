@@ -468,18 +468,18 @@
       "thumb": "products/binrunner.svg",
       "thumb_kind": "tile",
       "cta_card": "Watch the demo",
-      "card_tagline": "Assistant editor. Junior editor. Mastering expert.",
-      "card_desc": "An AI editor for Avid Media Composer. It transcribes footage, recognizes what is in the picture, finds selects and b-roll, builds rough assemblies, and preps the online and the master. Free and open source.",
+      "card_tagline": "Assistant editor. Story producer. Junior editor. Mastering expert.",
+      "card_desc": "An AI editor for Avid Media Composer. It transcribes footage, recognizes what is in the picture, strings together bites, edits music, and preps the online and the master. Free and open source.",
       "shot": "products/binrunner.svg",
       "shot_kind": "tile",
-      "meta_desc": "Binrunner is an AI assistant editor, junior editor and mastering expert for Avid Media Composer: transcription, image recognition, selects, b-roll search, rough assemblies, online prep and masters. Free, open source, in beta.",
+      "meta_desc": "Binrunner is an AI assistant editor, story producer, junior editor and mastering expert for Avid Media Composer: transcription, image recognition, story producing, music editing, online prep and masters. Free, open source, in beta.",
       "og_image": "products/og-binrunner.png",
-      "tagline": "Assistant editor. Junior editor. Mastering expert.",
+      "tagline": "Assistant editor. Story producer. Junior editor. Mastering expert.",
       "sub": "An AI editor for Avid Media Composer. It works the footage from first transcript to final master, and you bring the taste.",
       "h2": "Every job in the bay, <span class='g'>cut your way</span>.",
       "paras": [
-        "Today Binrunner does the work of an assistant editor and a junior editor. It transcribes your interviews, recognizes what is in the picture, pulls selects, finds b-roll, and turns a paper cut or a topic into a rough assembly in Avid. Then it preps the online and exports the master.",
-        "What it can't bring is you. Binrunner already follows your house rules, from naming to track layout, and we have used it to build rough cuts and finished one-minute cuts in Avid. Coming soon: those cutting recipes in the public release, training it on your own cuts so it learns to edit the way you edit, and in time every job in the edit bay.",
+        "Today Binrunner does the work of an assistant editor, a story producer and a junior editor. It transcribes your interviews, recognizes what is in the picture, finds b-roll, pulls bites, strings them together from a subject or your paper cut, and edits music. Then it preps the online and exports the master.",
+        "What it can't bring is you. Binrunner already follows your house rules, from naming to track layout, and we have used it to build rough cuts and finished one-minute cuts in Avid. Coming soon: training it on your own cuts so it learns to edit the way you edit, and in time every job in the edit bay.",
         "It is an MCP server, so it works with Claude or any other MCP app. Other editing platforms are coming too. Not affiliated with or endorsed by Avid Technology, Inc."
       ],
       "feats": [
@@ -492,8 +492,12 @@
           "Describe a shot and it finds it, b-roll included."
         ],
         [
-          "Selects and rough assemblies",
-          "Pulls bites by topic, or builds a sequence in Avid from your paper cut."
+          "Story producing",
+          "Pulls bites by topic and strings them together, from a subject or your paper cut."
+        ],
+        [
+          "Music editing",
+          "Creates playlists and selects, adds music to cuts, cuts to length and cuts to the beat."
         ],
         [
           "Online and mastering",
