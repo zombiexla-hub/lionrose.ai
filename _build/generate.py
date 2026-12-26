@@ -34,6 +34,9 @@ DETAIL = '''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{name} | LionRose</title>
 {seo}
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="lionrose-green.css" />
 </head>
@@ -46,7 +49,7 @@ DETAIL = '''<!DOCTYPE html>
 </div>
 
 <nav>
-  <a class="logo" href="index.html">Lion<b>Rose</b></a>
+  <a class="logo" href="index.html"><img src="/brand/lionrose-shield.svg" alt="" width="35" height="44">Lion<b>Rose</b></a>
   <ul class="navlinks">
     <li><a href="web.html">Web Dev</a></li>
     <li><a href="hr.html">HR</a></li>

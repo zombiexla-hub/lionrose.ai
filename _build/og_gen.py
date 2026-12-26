@@ -17,6 +17,10 @@ DEFS=f'''<defs>
 <radialGradient id="pg" cx="30%" cy="42%" r="90%"><stop offset="0%" stop-color="{PANEL}" stop-opacity="0.25"/><stop offset="100%" stop-color="{BG}" stop-opacity="0.95"/></radialGradient>
 <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="{GREEN}" stop-opacity="0"/><stop offset="50%" stop-color="{GREEN}" stop-opacity="0.05"/><stop offset="100%" stop-color="{GREEN}" stop-opacity="0"/></linearGradient>
 </defs>'''
+CREST=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","brand","lionrose-shield.svg")).read()
+def crest(fname):
+    h=400 if fname=="og-default" else 170; w=round(h*324/408); y=(H-h)//2 if h==400 else H-56-h
+    return CREST.replace("<svg ",f'<svg x="{W-72-w}" y="{y}" width="{w}" height="{h}" ',1)
 def esc(s): return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
 def render(name, tagline, status, fname):
     # wrap long names on two lines if needed
@@ -51,6 +55,7 @@ def render(name, tagline, status, fname):
 {title}
 <text x="72" y="{ty2}" font-family="ui-monospace,monospace" font-size="22" letter-spacing="1" fill="{SOFT}">{esc(tagline)}</text>
 <text x="72" y="{H-56}" font-family="ui-monospace,monospace" font-size="18" letter-spacing="3" fill="{MUTED}">lionrose.ai</text>
+{crest(fname)}
 </svg>'''
     open(f"/tmp/build/og/{fname}.svg","w").write(svg)
 

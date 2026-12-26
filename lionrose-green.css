@@ -15,8 +15,9 @@ a{color:inherit;text-decoration:none;}
 
 nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:13px var(--pad);
     background:rgba(6,10,8,0.55);backdrop-filter:blur(11px);-webkit-backdrop-filter:blur(11px);border-bottom:1px solid var(--border);}
-.logo{font-family:'Cinzel',serif;font-size:1.05rem;letter-spacing:0.2em;color:var(--white);}
-.logo b{color:var(--green);font-weight:600;}
+.logo{font-family:'Cinzel',serif;font-size:1.05rem;letter-spacing:0.2em;color:var(--white);display:inline-flex;align-items:center;}
+.logo img{display:block;width:35px;height:44px;margin-right:12px;}
+.logo b{color:#f0333c;font-weight:600;}
 .navlinks{display:flex;gap:1.5rem;align-items:center;list-style:none;}
 .navlinks a{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:#a7c9b8;transition:color .2s;}
 .navlinks a:hover,.navlinks a.active{color:var(--green);}
