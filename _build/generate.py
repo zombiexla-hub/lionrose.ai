@@ -80,7 +80,7 @@ DETAIL = '''<!DOCTYPE html>
     <div class="pdetail">
       <div class="pshot"><img src="{shot}" alt="{name} preview" /></div>
       <div class="pinfo">
-        <span class="k"><i></i>{name} &middot; {status}</span>
+        <span class="k"><i></i>{display} &middot; {status}</span>
         <h2 class="title">{h2}</h2>
         {paras}
       </div>
@@ -110,7 +110,7 @@ DETAIL = '''<!DOCTYPE html>
 <footer>
   <div class="status"><span>SYSTEM: LIONROSE // STUDIO</span><span>//</span><span>PRODUCT: {name}</span><span>//</span><span>STATUS: <span class="on">{status}</span></span></div>
   <div class="fnav"><a href="index.html">Home</a><a href="index.html#building">Products</a><a href="web.html">Web Development</a><a href="hr.html">Human Resources</a><a href="media.html">Media</a><a href="production.html">Production</a><a href="https://www.linkedin.com/company/lionrose-ai/" target="_blank" rel="noopener">LinkedIn</a><a href="privacy.html">Privacy</a></div>
-  <div class="fname">LionRose Entertainment Inc.</div>
+  <div class="fname">LionRose Entertainment Inc.</div>{tm_block}
 </footer>
 
 <script src="lionrose-green.js"></script>
@@ -132,7 +132,7 @@ def card(p):
             '          <p>%s</p>\n'
             '          <span class="golink">%s &#8599;</span>\n'
             '        </div>\n'
-            '      </a>') % (href, attrs, p["thumb"], p["name"], p["name"], stcls,
+            '      </a>') % (href, attrs, p["thumb"], p["name"], p.get("display_name", p["name"]), stcls,
                             p["status"], p["card_tagline"], p["card_desc"], p["cta_card"])
 
 def video_tag(p):
@@ -152,7 +152,7 @@ def vid_tile(p):
             '          <div class="tg">%s</div>\n'
             '          <a class="golink" href="%s"%s>%s &#8599;</a>\n'
             '        </div>\n'
-            '      </div>') % (video_tag(p), p["name"], stcls, p["status"], p["card_tagline"], href, attrs, p["cta_card"])
+            '      </div>') % (video_tag(p), p.get("display_name", p["name"]), stcls, p["status"], p["card_tagline"], href, attrs, p["cta_card"])
 
 def build_section():
     s = DATA["section"]
@@ -188,7 +188,8 @@ def build_detail(p):
             'aria-label="%s demo video"></video></div>\n  </div>\n</section>\n\n'
             ) % (DATA["section"].get("watch_k", "Watch"), p["demo"], p["demo_poster"], p["name"])
     feats = "\n      ".join('<div class="card"><h3 class="dc">%s</h3><p>%s</p></div>' % (ft, fd) for ft, fd in p["feats"])
-    return DETAIL.format(name=p["name"], seo=seo, words=p["words"], tagline=p["tagline"],
+    tm_block = ('\n  <p style="margin-top:.8rem;font-size:.8rem;opacity:.75;">%s</p>' % p["tm_notice"]) if p.get("tm_notice") else ''
+    return DETAIL.format(name=p["name"], display=p.get("display_name", p["name"]), tm_block=tm_block, seo=seo, words=p["words"], tagline=p["tagline"],
         sub=p["sub"], shot=p["shot"], status=p["status"], h2=p["h2"], paras=paras, feats=feats,
         cta_href=p["cta_href"], cta_label=p["cta_label"], cta_k=p["cta_k"],
         cta_title=p["cta_title"], cta_lede=p["cta_lede"], video_block=video_block)

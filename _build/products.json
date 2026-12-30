@@ -461,6 +461,8 @@
     {
       "slug": "binrunner",
       "name": "Binrunner",
+      "display_name": "Binrunner&trade;",
+      "tm_notice": "Binrunner is a trademark of LionRose Entertainment Inc. U.S. trademark application pending (Serial No. 50296522).",
       "status": "Beta",
       "status_class": "beta",
       "has_detail": true,
